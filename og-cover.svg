@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Celina Septic — septic pumping, installation and aerobic maintenance in Celina, Texas">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2e3a"/>
+      <stop offset="1" stop-color="#164e63"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <ellipse cx="300" cy="430" rx="170" ry="52"/>
+    <path d="M130 430 L130 372 M470 430 L470 372"/>
+    <path d="M212 372 L212 322 L388 322 L388 372"/>
+    <path d="M282 322 L282 268 L318 268 L318 322"/>
+    <path d="M560 486 L560 400 L640 348 L720 400 L720 486"/>
+    <path d="M618 486 L618 430 L662 430 L662 486"/>
+    <path d="M48 486 L1152 486"/>
+    <circle cx="952" cy="150" r="42"/>
+    <path d="M820 486 C860 420 900 420 940 486 M980 486 C1010 440 1040 440 1070 486" opacity="0.55"/>
+  </g>
+  <g fill="#d97706"><circle cx="196" cy="452" r="15"/><circle cx="404" cy="452" r="15"/></g>
+  <text x="80" y="150" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="800" fill="#ffffff">Celina <tspan fill="#d97706">Septic</tspan></text>
+  <text x="84" y="216" font-family="Arial, Helvetica, sans-serif" font-size="39" fill="#d7e6eb">Pumping · Installation · Aerobic Maintenance — Celina, TX</text>
+  <text x="84" y="566" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#ffffff">Pumping $275–$425 · Licensed Local Providers</text>
+</svg>
