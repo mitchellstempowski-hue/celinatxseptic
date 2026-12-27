@@ -127,6 +127,7 @@
 <section class="quote" style="margin-top:24px;padding-top:24px"><div>
 <h2>Two-step quote form</h2>
 <form class="q" id="quote-form" action="https://formspree.io/f/mjyrjzrb" method="post">
+<input type="hidden" name="_next" value="https://celinatxseptic.com/thanks.html">
 <fieldset>
 <legend>Step 1 — Service &amp; contact</legend>
 <div class="grid">
@@ -224,5 +225,29 @@
 <p class="disc">CelinaSeptic.com is a septic service coordination service, not a septic company. We do not own pump trucks, hold an OSSF installer license, or perform pumping, installation, maintenance or repairs ourselves. Work is fulfilled by independent, licensed local septic providers serving the Celina area, and your confirmed quote, service agreement and invoice come from the provider assigned to your job. Prices shown on this site are typical Celina-area market ranges for guidance only, checked December 2026 — your confirmed price is the one quoted before work begins. We never publish customer reviews or ratings we cannot verify.</p>
 </div></footer>
 <a class="sticky-call" href="tel:+14694719689">Call (469) 471-9689</a>
+<script>
+(function(){
+var forms=document.querySelectorAll('form[action*="formspree.io"]');
+forms.forEach(function(f){
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var btn=f.querySelector('[type="submit"]');
+  if(btn){btn.disabled=true;btn.textContent='Sending\u2026';}
+  var done=function(){
+    var s=document.createElement('div');
+    s.setAttribute('role','status');
+    s.style.cssText='margin-top:16px;padding:16px 18px;border:2px solid #2e7d32;border-radius:10px;background:#eef7f2;color:#1c2430';
+    s.innerHTML='<strong>Thanks \u2014 your request is in.</strong><br>You\u2019ll hear back <strong>within 24 hours</strong> \u2014 that\u2019s the standard we hold every request to, weekends included.';
+    f.style.display='none';
+    f.parentNode.insertBefore(s,f.nextSibling);
+    s.scrollIntoView({behavior:'smooth',block:'center'});
+  };
+  fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+   .then(function(r){ if(r.ok){done();} else { f.submit(); } })
+   .catch(function(){ f.submit(); });
+ });
+});
+})();
+</script>
 </body>
 </html>
