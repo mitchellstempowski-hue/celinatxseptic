@@ -30,3 +30,7 @@ Key facts: Celina subdivision homes are on city sewer; septic serves the acreage
 - [Weston, TX](https://celinatxseptic.com/service-areas/weston.html)
 - [Anna, TX](https://celinatxseptic.com/service-areas/anna.html)
 - [McKinney, TX](https://celinatxseptic.com/service-areas/mckinney.html)
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://celinatxseptic.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
