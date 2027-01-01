@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://celinatxseptic.com/service-areas/weston.html">
 <meta property="og:image" content="https://celinatxseptic.com/og-cover.svg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='22' width='48' height='30' rx='6' fill='%23164e63'/%3E%3Crect x='4' y='14' width='56' height='9' rx='3' fill='%23d97706'/%3E%3Crect x='26' y='4' width='12' height='12' rx='2' fill='%23164e63'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../styles.css?v=20261227a">
+<link rel="stylesheet" href="../styles.css?v=20270101p2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -143,13 +143,13 @@
 <header class="site"><div class="wrap hd">
 <a class="logo" href="../index.html">Celina <span>Septic</span></a>
 <nav class="main"><a href="../services.html">Services</a><a href="../pricing.html">Pricing</a><a href="../permits.html">Permits &amp; Rules</a><a href="../how-it-works.html">How It Works</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></nav>
-<a class="btn hd-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<a class="hd-call" href="tel:+19182689648">Call or text (918) 268-9648</a>
 </div></header>
 <section class="hero"><div class="wrap">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> <span class="sep">›</span> <a href="../service-areas.html">Service Areas</a> <span class="sep">›</span> <span aria-current="page">Weston, TX</span></nav>
 <h1>Septic Service in Weston, TX — Rural Collin County</h1>
 <p class="lede">Weston is one of Collin County's oldest and most rural communities — a small town on FM 543 surrounded by farm and acreage properties where septic is simply how every home works. Systems here skew older and conventional, the clay is classic Blackland Prairie, and Collin County holds the permits and records. Pumping typically runs $275–$425.</p>
-<div class="cta-row"><a class="btn" href="tel:+19182689648">Call (918) 268-9648</a><a class="btn ghost" href="../contact.html">Get a quote online</a></div>
+<div class="cta-row"><a class="btn" href="#quote">Get My Free Quote</a><span class="cta-alt">Prefer to talk? Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span></div>
 <p class="small light">Celina Septic is a coordination service: we connect you with a licensed local provider, and your confirmed quote and agreement come from that provider.</p>
 </div></section>
 <main><div class="wrap">
@@ -172,7 +172,73 @@
 <details class="faq"><summary>Does an old conventional system have to be replaced with an aerobic one?</summary><p>Only if the site evaluation for the replacement permit says so — but in Weston's Blackland clay, that is the common outcome. The replacement is permitted under today's rules and soil findings, not grandfathered to the original system's design.</p></details>
 <p>More detail: the <a href="../pricing.html">Local Price Index</a>, the <a href="../permits.html">Permit &amp; Rules Matrix</a> (Collin County included), and the <a href="../faq.html">area-wide FAQ</a>.</p>
 </div></main>
-<section class="cta-band"><div class="wrap"><p><b>Want a price right now?</b> Call and we will walk through your system, your soil and your options, then line up a licensed local provider with the price confirmed before any work starts.</p><a class="btn" href="tel:+19182689648">Call (918) 268-9648</a></div></section>
+<section class="cta-band"><div class="wrap"><p><b>Want a price right now?</b> Get a free, exact quote online — we respond within 24 hours.</p><a class="btn" href="#quote">Get My Free Quote</a><span class="cta-alt">Prefer to talk? Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span></div></section>
+<section class="quote" id="quote" style="margin-top:24px;padding-top:24px"><div>
+<h2>Two-step quote form</h2>
+<form class="q" id="quote-form" action="https://formspree.io/f/mjyrjzrb" method="post">
+<input type="hidden" name="_next" value="https://celinatxseptic.com/thanks.html">
+<fieldset>
+<legend>Step 1 — Service &amp; contact</legend>
+<div class="grid">
+<div><label for="f-service">Service needed
+<select id="f-service" name="service" required>
+<option value="">Choose a service…</option>
+<option value="Septic pumping">Septic pumping</option>
+<option value="Septic installation">Septic installation (new or replacement)</option>
+<option value="Aerobic maintenance contract">Aerobic maintenance contract</option>
+<option value="Septic inspection">Septic inspection (real-estate / pre-purchase)</option>
+<option value="Riser installation">Riser installation</option>
+<option value="Not sure">Not sure — help me figure it out</option>
+</select></label></div>
+<div><label for="f-zip">Property ZIP code<input id="f-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" required></label></div>
+<div class="full"><label for="f-phone">Mobile phone<input id="f-phone" name="phone" type="tel" autocomplete="tel" required></label></div>
+</div>
+<p style="margin-top:14px"><button class="btn alt" type="button" id="to-step-2">Continue to step 2</button></p>
+</fieldset>
+<fieldset id="step-2">
+<legend>Step 2 — Property details</legend>
+<div class="grid">
+<div><label for="f-name">Full name<input id="f-name" name="name" type="text" autocomplete="name"></label></div>
+<div><label for="f-address">Property address<input id="f-address" name="property_address" type="text" autocomplete="street-address"></label></div>
+<div><label for="f-system">System type
+<select id="f-system" name="system_type">
+<option value="Unknown">I don't know</option>
+<option value="Conventional">Conventional (tank + drainfield)</option>
+<option value="Aerobic">Aerobic (ATU with spray field)</option>
+</select></label></div>
+<div><label for="f-timing">Timing<input id="f-timing" name="timing" type="text" placeholder="e.g. This week; closing on the 15th; just planning"></label></div>
+<div class="full"><label for="f-details">Anything we should know?<textarea id="f-details" name="details" rows="3" placeholder="Tank location if known, alarm sounding, buying/selling deadlines, access notes (gate, long driveway)…"></textarea></label></div>
+</div>
+</fieldset>
+<input type="hidden" name="landing_page" id="h-landing" value="">
+<input type="hidden" name="referrer" id="h-referrer" value="">
+<input type="hidden" name="utm_source" id="h-us" value="">
+<input type="hidden" name="utm_medium" id="h-um" value="">
+<input type="hidden" name="utm_campaign" id="h-uc" value="">
+<div class="full"><button class="btn" type="submit">Send My Request</button>
+<small style="display:block;margin-top:10px">By submitting this form, you agree to be contacted about your request by Celina Septic and the one local septic provider assigned to your job, by phone, text and email, including by automated means, at the number and address you provided. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out of texts at any time.</small></div>
+</form>
+<script>
+(function(){
+  var p = new URLSearchParams(window.location.search);
+  document.getElementById('h-landing').value = window.location.href;
+  document.getElementById('h-referrer').value = document.referrer || '';
+  document.getElementById('h-us').value = p.get('utm_source') || '';
+  document.getElementById('h-um').value = p.get('utm_medium') || '';
+  document.getElementById('h-uc').value = p.get('utm_campaign') || '';
+  var s2 = document.getElementById('step-2');
+  var btn = document.getElementById('to-step-2');
+  s2.style.display = 'none';
+  btn.addEventListener('click', function(){
+    var svc = document.getElementById('f-service'), zip = document.getElementById('f-zip'), ph = document.getElementById('f-phone');
+    if (!svc.value || !zip.checkValidity() || !ph.value) { (svc.value ? (zip.checkValidity() ? ph : zip) : svc).focus(); return; }
+    s2.style.display = ''; btn.style.display = 'none';
+    document.getElementById('f-name').focus();
+  });
+})();
+</script>
+<p class="small">After you send the form: the assigned provider contacts you to confirm details and price before any work is scheduled. If we cannot match your job, we will tell you that plainly rather than leave you waiting.</p>
+</div></section>
 <footer class="site"><div class="wrap">
 <div class="cols">
 <div>
@@ -203,6 +269,33 @@
 <p class="legal"><a href="../terms.html">Terms of Service</a> · <a href="../privacy.html">Privacy Policy</a> · <a href="../refunds.html">Refunds &amp; Cancellation</a> · Operated by MS ECOM LLC, Troy, Michigan.</p>
 <p class="disc">CelinaSeptic.com is a septic service coordination service, not a septic company. We do not own pump trucks, hold an OSSF installer license, or perform pumping, installation, maintenance or repairs ourselves. Work is fulfilled by independent, licensed local septic providers serving the Celina area, and your confirmed quote, service agreement and invoice come from the provider assigned to your job. Prices shown on this site are typical Celina-area market ranges for guidance only, checked December 2026 — your confirmed price is the one quoted before work begins. We never publish customer reviews or ratings we cannot verify.</p>
 </div></footer>
-<a class="sticky-call" href="tel:+19182689648">Call (918) 268-9648</a>
+<div class="sticky-quote" role="region" aria-label="Get a quote"><p class="sq-text">Get a free, exact quote — response within 24 hours</p><a class="btn sq-btn" href="#quote">Get My Free Quote</a><span class="sq-call">Call or <a href="sms:+19182689648">text</a> <a href="tel:+19182689648">(918) 268-9648</a></span><button type="button" class="sq-x" aria-label="Dismiss">&times;</button></div>
+<script>
+(function(){
+var forms=document.querySelectorAll('form[action*="formspree.io"]');
+forms.forEach(function(f){
+ f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var btn=f.querySelector('[type="submit"]');
+  if(btn){btn.disabled=true;btn.textContent='Sending\u2026';}
+  var done=function(){
+    var s=document.createElement('div');
+    s.setAttribute('role','status');
+    s.style.cssText='margin-top:16px;padding:16px 18px;border:2px solid #2e7d32;border-radius:10px;background:#eef7f2;color:#1c2430';
+    s.innerHTML='<strong>Thanks \u2014 your request is in.</strong><br>You\u2019ll hear back <strong>within 24 hours</strong> \u2014 that\u2019s the standard we hold every request to, weekends included.';
+    f.style.display='none';
+    f.parentNode.insertBefore(s,f.nextSibling);
+    s.scrollIntoView({behavior:'smooth',block:'center'});
+  };
+  fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+   .then(function(r){ if(r.ok){done();} else { f.submit(); } })
+   .catch(function(){ f.submit(); });
+ });
+});
+})();
+</script>
+<script>
+(function(){var b=document.querySelector('.sticky-quote');if(!b)return;var hide=function(){b.style.display='none';document.body.classList.add('sq-off');};try{if(sessionStorage.getItem('sqDismissed')==='1'){hide();}}catch(e){}var x=b.querySelector('.sq-x');if(x){x.addEventListener('click',function(){hide();try{sessionStorage.setItem('sqDismissed','1');}catch(e){}});}})();
+</script>
 </body>
 </html>
